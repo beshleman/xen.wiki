@@ -18,3 +18,5 @@ Current RFC target is: enable hypervisor dynamic memory and UART
 * Determine a way to _not_ stomp over OpenSBI (causing a PMP fault) when finding an address space for the heaps [RFC]
     * There are some ideas in the works using the FDT to pass OpenSBI's protected space to the hypervisor, further
       investigation needed...
+* Implement a scheme to prevent re-mapping already used pages with `map_domain_page()` in `mm.c`, the scheme ARM uses 
+   will not work for RISC-V sv39.
