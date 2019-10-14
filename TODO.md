@@ -13,6 +13,8 @@ Current RFC target is: enable hypervisor dynamic memory and UART
 * Cleanup `_setup_initial_pagetables` to reduced reproduced variables [RFC]
 * Refactor page table entry routines into functions/macros [RFC]
 * Debate the naming of `link_` and `load_` variable names.  Are they clear?
+* Properly implement guest atomics `guest_atomics.h`
+* Implement `EARLY_PRINTK`
 * Determine a way to _not_ stomp over OpenSBI (causing a PMP fault) when finding an address space for the heaps [RFC]
     * There are some ideas in the works using the FDT to pass OpenSBI's protected space to the hypervisor, further
       investigation needed...
