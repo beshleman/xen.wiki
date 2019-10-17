@@ -20,3 +20,4 @@ Current RFC target is: enable hypervisor dynamic memory and UART
       investigation needed...
 * Implement a scheme to prevent re-mapping already used pages with `map_domain_page()` in `mm.c`, the scheme ARM uses 
    will not work for RISC-V sv39.
+* Setup trap vector (currently there is no IRQ handling)
